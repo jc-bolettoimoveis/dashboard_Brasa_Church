@@ -2473,5 +2473,123 @@
     "cond": "Sol"
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "label": "29/11",
+  "mes": "Nov",
+  "venue": "Teatro",
+  "total": 3903,
+  "services": {
+   "9": 791,
+   "11": 791,
+   "16": 791,
+   "18": 791,
+   "20": 739
+  },
+  "holiday": "",
+  "wc": "",
+  "note": "",
+  "wx": {
+   "9": {
+    "temp": 25.1,
+    "app": 28.0,
+    "wind": 3.9,
+    "precip": 0,
+    "cloud": 0,
+    "cond": "Sol"
+   },
+   "11": {
+    "temp": 27.4,
+    "app": 31.7,
+    "wind": 6.0,
+    "precip": 0,
+    "cloud": 26,
+    "cond": "Sol"
+   },
+   "16": {
+    "temp": 27.5,
+    "app": 29.0,
+    "wind": 17.3,
+    "precip": 0,
+    "cloud": 29,
+    "cond": "Sol"
+   },
+   "18": {
+    "temp": 25.0,
+    "app": 26.1,
+    "wind": 17.1,
+    "precip": 0,
+    "cloud": 14,
+    "cond": "Sol"
+   },
+   "20": {
+    "temp": 22.3,
+    "app": 23.0,
+    "wind": 17.0,
+    "precip": 0,
+    "cloud": 19,
+    "cond": "Sol"
+   }
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "label": "06/12",
+  "mes": "Dez",
+  "venue": "Teatro",
+  "total": 3687,
+  "services": {
+   "9": 675,
+   "11": 1052,
+   "16": 791,
+   "18": 791,
+   "20": 378
+  },
+  "holiday": "",
+  "wc": "",
+  "note": "",
+  "wx": {
+   "9": {
+    "temp": 26.9,
+    "app": 29.1,
+    "wind": 6.2,
+    "precip": 0,
+    "cloud": 96,
+    "cond": "Nublado"
+   },
+   "11": {
+    "temp": 29.8,
+    "app": 34.2,
+    "wind": 6.0,
+    "precip": 0,
+    "cloud": 85,
+    "cond": "Nublado"
+   },
+   "16": {
+    "temp": 31.3,
+    "app": 33.5,
+    "wind": 6.0,
+    "precip": 0,
+    "cloud": 100,
+    "cond": "Nublado"
+   },
+   "18": {
+    "temp": 24.4,
+    "app": 27.2,
+    "wind": 8.9,
+    "precip": 0.3,
+    "cloud": 99,
+    "cond": "Garoa"
+   },
+   "20": {
+    "temp": 23.5,
+    "app": 26.6,
+    "wind": 8.0,
+    "precip": 0.1,
+    "cloud": 100,
+    "cond": "Garoa"
+   }
+  }
  }
 ]
