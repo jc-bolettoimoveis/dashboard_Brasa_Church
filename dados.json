@@ -2538,12 +2538,12 @@
   "label": "06/12",
   "mes": "Dez",
   "venue": "Teatro",
-  "total": 3687,
+  "total": 3470,
   "services": {
    "9": 675,
    "11": 1052,
-   "16": 791,
-   "18": 791,
+   "16": 673,
+   "18": 692,
    "20": 378
   },
   "holiday": "",
@@ -2589,6 +2589,65 @@
     "precip": 0.1,
     "cloud": 100,
     "cond": "Garoa"
+   }
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "label": "13/12",
+  "mes": "Dez",
+  "venue": "Teatro",
+  "total": 3159,
+  "services": {
+   "9": 477,
+   "11": 877,
+   "16": 673,
+   "18": 692,
+   "20": 440
+  },
+  "holiday": "",
+  "wc": "",
+  "note": "",
+  "wx": {
+   "9": {
+    "temp": 25.2,
+    "app": 28.8,
+    "wind": 5.5,
+    "precip": 0,
+    "cloud": 98,
+    "cond": "Nublado"
+   },
+   "11": {
+    "temp": 28.0,
+    "app": 31.4,
+    "wind": 11.1,
+    "precip": 0,
+    "cloud": 100,
+    "cond": "Nublado"
+   },
+   "16": {
+    "temp": 26.9,
+    "app": 30.1,
+    "wind": 8.1,
+    "precip": 0,
+    "cloud": 100,
+    "cond": "Nublado"
+   },
+   "18": {
+    "temp": 24.3,
+    "app": 28.9,
+    "wind": 7.9,
+    "precip": 2.5,
+    "cloud": 100,
+    "cond": "Chuva"
+   },
+   "20": {
+    "temp": 23.6,
+    "app": 27.6,
+    "wind": 10.4,
+    "precip": 0,
+    "cloud": 100,
+    "cond": "Nublado"
    }
   }
  }
