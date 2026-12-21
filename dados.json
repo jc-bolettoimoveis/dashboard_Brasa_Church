@@ -2650,5 +2650,64 @@
     "cond": "Nublado"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "label": "20/12",
+  "mes": "Dez",
+  "venue": "Teatro",
+  "total": 3173,
+  "services": {
+   "9": 679,
+   "11": 840,
+   "16": 549,
+   "18": 597,
+   "20": 508
+  },
+  "holiday": "",
+  "wc": "",
+  "note": "",
+  "wx": {
+   "9": {
+    "temp": 25.7,
+    "app": 28.8,
+    "wind": 8.5,
+    "precip": 0,
+    "cloud": 41,
+    "cond": "Parcial"
+   },
+   "11": {
+    "temp": 28.1,
+    "app": 33.5,
+    "wind": 4.9,
+    "precip": 0.1,
+    "cloud": 35,
+    "cond": "Garoa"
+   },
+   "16": {
+    "temp": 28.0,
+    "app": 31.5,
+    "wind": 11.5,
+    "precip": 0.8,
+    "cloud": 63,
+    "cond": "Chuva"
+   },
+   "18": {
+    "temp": 25.1,
+    "app": 29.7,
+    "wind": 5.8,
+    "precip": 0.7,
+    "cloud": 20,
+    "cond": "Chuva"
+   },
+   "20": {
+    "temp": 24.2,
+    "app": 27.8,
+    "wind": 8.4,
+    "precip": 0,
+    "cloud": 46,
+    "cond": "Parcial"
+   }
+  }
  }
 ]
