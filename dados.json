@@ -2709,5 +2709,64 @@
     "cond": "Parcial"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "label": "27/12",
+  "mes": "Dez",
+  "venue": "Teatro",
+  "total": 2778,
+  "services": {
+   "9": 467,
+   "11": 711,
+   "16": 480,
+   "18": 582,
+   "20": 538
+  },
+  "holiday": "",
+  "wc": "",
+  "note": "",
+  "wx": {
+   "9": {
+    "temp": 25.9,
+    "app": 29.1,
+    "wind": 6.1,
+    "precip": 0,
+    "cloud": 31,
+    "cond": "Parcial"
+   },
+   "11": {
+    "temp": 27.6,
+    "app": 31.8,
+    "wind": 8.3,
+    "precip": 0,
+    "cloud": 35,
+    "cond": "Parcial"
+   },
+   "16": {
+    "temp": 28.2,
+    "app": 30.6,
+    "wind": 14.3,
+    "precip": 0,
+    "cloud": 57,
+    "cond": "Parcial"
+   },
+   "18": {
+    "temp": 26.1,
+    "app": 27.0,
+    "wind": 15.6,
+    "precip": 0,
+    "cloud": 90,
+    "cond": "Nublado"
+   },
+   "20": {
+    "temp": 23.1,
+    "app": 23.4,
+    "wind": 14.3,
+    "precip": 0,
+    "cloud": 89,
+    "cond": "Nublado"
+   }
+  }
  }
 ]
